@@ -26,7 +26,7 @@ function Image() {
 
             {visible && (
                 <a
-                    href="https://www.comune.roma.it/"
+                    href="https://www.turismoroma.it/en"
                     target="_blank"
                     rel="noopener noreferrer"
                 >
