@@ -31,7 +31,7 @@ function Image() {
                     rel="noopener noreferrer"
                 >
                     <img
-                        src={`${process.env.PUBLIC_URL}https://s3.eu-west-1.amazonaws.com/ryo-prod-public-398019065442/public_9_merveilles_rome_antique_poster_en_040888d866.jpg`}
+                        src="https://s3.eu-west-1.amazonaws.com/ryo-prod-public-398019065442/public_9_merveilles_rome_antique_poster_en_040888d866.jpg"
                         alt="The Colosseum"
                         style={{ width: width + "px" }}
                         className="city-image"
