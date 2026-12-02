@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/FE-148-Variant-lab7/static/css/main.42db17f0.css",
-    "main.js": "/FE-148-Variant-lab7/static/js/main.a9622fb6.js",
+    "main.js": "/FE-148-Variant-lab7/static/js/main.53a448f6.js",
     "index.html": "/FE-148-Variant-lab7/index.html",
     "main.42db17f0.css.map": "/FE-148-Variant-lab7/static/css/main.42db17f0.css.map",
-    "main.a9622fb6.js.map": "/FE-148-Variant-lab7/static/js/main.a9622fb6.js.map"
+    "main.53a448f6.js.map": "/FE-148-Variant-lab7/static/js/main.53a448f6.js.map"
   },
   "entrypoints": [
     "static/css/main.42db17f0.css",
-    "static/js/main.a9622fb6.js"
+    "static/js/main.53a448f6.js"
   ]
 }
