@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/FE-148-Variant-lab7/static/css/main.42db17f0.css",
+    "main.js": "/FE-148-Variant-lab7/static/js/main.a13ad58d.js",
+    "index.html": "/FE-148-Variant-lab7/index.html",
+    "main.42db17f0.css.map": "/FE-148-Variant-lab7/static/css/main.42db17f0.css.map",
+    "main.a13ad58d.js.map": "/FE-148-Variant-lab7/static/js/main.a13ad58d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.42db17f0.css",
+    "static/js/main.a13ad58d.js"
+  ]
+}
